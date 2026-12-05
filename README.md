@@ -33,22 +33,22 @@ The project is built in a Kaggle notebook and has a Gradio web UI you can share 
 ### Welcome screen
 An empty chat shows a welcome message, the example questions and an empty "Behind the scenes" panel.
 
-![Welcome screen](screenshots/01-welcome-screen.png)
+![Welcome screen](/01-welcome-screen.png)
 
 ### While the agent is working
 The question appears straight away with a "Thinking and checking the database…" bubble, and the side panel shows `Tool: working...` while the LLM chooses a tool and writes the SQL.
 
-![Agent thinking](screenshots/02-thinking.png)
+![Agent thinking](/02-thinking.png)
 
 ### Text-to-SQL answer
 *"Which 5 states have the most sellers?"* The agent picked the Text-to-SQL tool and wrote a `GROUP BY` query on `tbl_seller`. The side panel shows the generated SQL and the five raw rows, so you can check the written answer against the data.
 
-![Text-to-SQL answer with generated SQL and raw data](screenshots/03-text-to-sql-answer.png)
+![Text-to-SQL answer with generated SQL and raw data](/03-text-to-sql-answer.png)
 
 ### Follow-up question in the same chat
 *"How many orders were delivered late?"* The agent compared `order_delivered_customer_date` with `order_estimated_delivery_date` and found **7,827** late orders. Earlier answers stay in the conversation.
 
-![Late deliveries answer](screenshots/04-late-orders.png)
+![Late deliveries answer](/04-late-orders.png)
 
 ---
 
